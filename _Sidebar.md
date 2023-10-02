@@ -1,10 +1,14 @@
-## Лекции
+# Лекции
+
+[На начальную страницу](https://github.com/sasha0000kr/Hardware-architecture/wiki)
+
 [Содержание](https://github.com/sasha0000kr/Hardware-architecture/wiki)
 
 
 
-## Другие материалы
-[Репозиторий ](https://github.com/sasha0000kr/Hardware-architecture/tree/master)
+# Другие материалы
+
+[Домашняя страница](https://github.com/sasha0000kr/Hardware-architecture/tree/master)
 
 [Инструкция для студентов](https://github.com/sasha0000kr/Hardware-architecture/blob/master/README.md)
 
