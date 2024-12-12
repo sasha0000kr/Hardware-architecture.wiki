@@ -7,7 +7,7 @@
 
 Лекция №1 ["Введение в дисциплину"](https://github.com/sasha0000kr/Hardware-architecture/wiki/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-%D0%B4%D0%B8%D1%81%D1%86%D0%B8%D0%BF%D0%BB%D0%B8%D0%BD%D1%83)
 
-Лекция №2 "Классы вычислительных машин"
+Лекция №2 ["Классы вычислительных машин"](https://github.com/sasha0000kr/Hardware-architecture/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D1%8B-%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD)
 
 Лекция №3 "Представление информации в ЭВМ. Арифметические основы ЭВМ."
 
